@@ -1580,7 +1580,7 @@ ul.guide-list--items > .guide-item > div::before { content: ""; position: absolu
 .cancel-policy-via { margin: 12px 0 12px; padding: 12px 14px; background: var(--color-bg); border-radius: 4px; font-size: .85rem; line-height: 1.8; color: var(--color-ink); }
 .cancel-policy-via p, .cancel-policy-via ul { margin: 0; }
 .cancel-policy-via strong { color: #c62828; }
-.cancel-policy-via ul { margin-top: 6px; padding-left: 1.3em; }
+.cancel-policy-via ul { margin-top: 6px; padding-left: 1.3em; color: #c62828; font-weight: 700; }
 .cancel-policy-text { margin: 4px 0 0; font-size: .88rem; line-height: 1.8; color: var(--color-ink); }
 .cancel-policy-link { margin: 14px 0 0; text-align: center; }
 .cancel-policy-link .btn { font-size: .88rem; }

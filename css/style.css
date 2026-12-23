@@ -1575,10 +1575,9 @@ ul.guide-list--items > .guide-item > div::before { content: ""; position: absolu
 #plan .cancel-policy + .cancel-policy { margin-top: 16px; }
 .cancel-policy-title { line-height: 1.6; }
 .cancel-policy-row dd strong.cancel-policy-free { font-size: 1.1rem; }
-.cancel-policy-asof { max-width: 900px; margin: 14px auto 0; font-size: .78rem; line-height: 1.8; color: var(--color-ink-soft); }
 .terms-inline-link { text-decoration: underline; text-underline-offset: 3px; }
 @media (max-width: 359px) { .cancel-policy-row dt, .cancel-policy-row dt span { white-space: normal; } }
-.cancel-policy-via { margin: 12px 0 6px; padding: 12px 14px; background: var(--color-bg); border-radius: 4px; font-size: .85rem; line-height: 1.8; color: var(--color-ink); }
+.cancel-policy-via { margin: 12px 0 12px; padding: 12px 14px; background: var(--color-bg); border-radius: 4px; font-size: .85rem; line-height: 1.8; color: var(--color-ink); }
 .cancel-policy-via p, .cancel-policy-via ul { margin: 0; }
 .cancel-policy-via strong { color: #c62828; }
 .cancel-policy-via ul { margin-top: 6px; padding-left: 1.3em; }

@@ -1584,3 +1584,14 @@ ul.guide-list--items > .guide-item > div::before { content: ""; position: absolu
 .cancel-policy-text { margin: 4px 0 0; font-size: .88rem; line-height: 1.8; color: var(--color-ink); }
 .cancel-policy-link { margin: 14px 0 0; text-align: center; }
 .cancel-policy-link .btn { font-size: .88rem; }
+/* 当日・現地払いの枠は小さめに、upnowには「おすすめ」を表示 */
+#plan .cancel-policy--small { max-width: 560px; padding: 12px 16px; }
+.cancel-policy--small .cancel-policy-title { margin-bottom: 2px; font-size: .82rem; line-height: 1.5; }
+.cancel-policy--small .cancel-policy-row { padding: 5px 0; }
+.cancel-policy--small .cancel-policy-row dt { font-size: .78rem; }
+.cancel-policy--small .cancel-policy-row dt span { display: inline; margin: 0 0 0 6px; font-size: .7rem; }
+.cancel-policy--small .cancel-policy-row dd { font-size: .74rem; }
+.cancel-policy--small .cancel-policy-row dd strong, .cancel-policy--small .cancel-policy-row dd strong.cancel-policy-free { font-size: .92rem; }
+.cancel-policy--small .cancel-policy-of { font-size: .7rem; }
+.cancel-policy-limited { margin: 8px 0 0; font-size: .7rem; line-height: 1.6; color: var(--color-ink-soft); }
+.cancel-policy-badge { display: block; width: fit-content; margin: 0 auto 6px; padding: 2px 14px; border-radius: 999px; background: #c62828; color: #fff; font-size: .78rem; font-weight: 700; line-height: 1.6; }

@@ -1595,3 +1595,11 @@ ul.guide-list--items > .guide-item > div::before { content: ""; position: absolu
 .cancel-policy--small .cancel-policy-of { font-size: .7rem; }
 .cancel-policy-limited { margin: 8px 0 0; font-size: .7rem; line-height: 1.6; color: var(--color-ink-soft); }
 .cancel-policy-badge { display: block; width: fit-content; margin: 0 auto 6px; padding: 2px 14px; border-radius: 999px; background: #c62828; color: #fff; font-size: .78rem; font-weight: 700; line-height: 1.6; }
+/* 利用規約 第4条：お支払い方法 */
+.terms-pay { margin: 8px 0; padding: 0 12px; background: var(--color-bg); border-radius: 2px; }
+.terms-pay div { padding: 10px 0; border-bottom: 1px solid var(--color-line); }
+.terms-pay div:last-child { border-bottom: none; }
+.terms-pay dt { margin: 0; font-size: .88rem; font-weight: 700; color: var(--color-ink); }
+.terms-pay dd { margin: 2px 0 0; font-size: .88rem; line-height: 1.8; color: var(--color-ink); }
+.terms-pay dd strong { color: #c62828; }
+.terms-pay dd span { display: block; margin-top: 2px; font-size: .8rem; color: var(--color-ink-soft); }

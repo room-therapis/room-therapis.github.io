@@ -1606,15 +1606,13 @@ ul.guide-list--items > .guide-item > div::before { content: ""; position: absolu
 /* ご利用プラン：upnowのおすすめ案内 */
 .upnow-rec { max-width: 640px; margin: 20px auto 0; padding: 20px; background: #fff; border: 2px solid var(--color-accent); border-radius: 4px; text-align: center; }
 .upnow-rec-title { margin: 0; font-family: var(--font-sans); font-size: 1.15rem; font-weight: 700; color: var(--color-ink); }
-.upnow-rec-list { list-style: none; width: fit-content; margin: 12px auto 0; padding: 0; text-align: left; }
-.upnow-rec-list li { position: relative; padding: 3px 0 3px 1.6em; font-size: .95rem; font-weight: 700; color: var(--color-ink); }
-.upnow-rec-list li::before { content: ""; position: absolute; left: .3em; top: .75em; width: .8em; height: .4em; border-left: 2px solid var(--color-accent); border-bottom: 2px solid var(--color-accent); transform: rotate(-45deg); }
+.upnow-rec-text { margin: 10px 0 0; font-size: .95rem; color: var(--color-ink); }
+.upnow-rec-text strong { color: #c62828; }
 .upnow-rec-link { margin: 14px 0 0; }
 .upnow-rec-link .btn { border-radius: 4px; min-width: 220px; }
 .upnow-rec-note { text-wrap: balance; margin: 12px 0 0; font-size: .8rem; line-height: 1.7; color: var(--color-ink-soft); }
 @media (min-width: 768px) {
   #plan .upnow-rec { max-width: 760px; }
-  .upnow-rec-list { display: flex; gap: 28px; }
 }
 @media (min-width: 1024px) {
   #plan .upnow-rec { max-width: 900px; }

@@ -1618,3 +1618,4 @@ ul.guide-list--items > .guide-item > div::before { content: ""; position: absolu
   #plan .upnow-rec { max-width: 900px; }
 }
 .cancel-policy-limited strong { color: #c62828; }
+.plan-notes strong { color: #c62828; }

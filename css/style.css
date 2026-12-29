@@ -1606,6 +1606,8 @@ ul.guide-list--items > .guide-item > div::before { content: ""; position: absolu
 /* ご利用プラン：upnowのおすすめ案内 */
 .upnow-rec { max-width: 640px; margin: 20px auto 0; padding: 20px; background: #fff; border: 2px solid var(--color-accent); border-radius: 4px; text-align: center; }
 .upnow-rec-title { margin: 0; font-family: var(--font-sans); font-size: 1.15rem; font-weight: 700; color: var(--color-ink); }
+.upnow-rec-text { margin: 10px 0 0; font-size: .95rem; color: var(--color-ink); }
+.upnow-rec-text strong { color: #c62828; }
 .upnow-rec-link { margin: 14px 0 0; }
 .upnow-rec-link .btn { border-radius: 4px; min-width: 220px; }
 .upnow-rec-note { text-wrap: balance; margin: 12px 0 0; font-size: .8rem; line-height: 1.7; color: var(--color-ink-soft); }

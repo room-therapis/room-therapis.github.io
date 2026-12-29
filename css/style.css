@@ -1617,3 +1617,4 @@ ul.guide-list--items > .guide-item > div::before { content: ""; position: absolu
 @media (min-width: 1024px) {
   #plan .upnow-rec { max-width: 900px; }
 }
+.cancel-policy-limited strong { color: #c62828; }
